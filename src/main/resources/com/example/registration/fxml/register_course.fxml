@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox spacing="18" xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.registration.controller.RegisterCourseController"
+      stylesheets="@../css/styles.css"
+      style="-fx-padding:25; -fx-background-color:#eef3fb;">
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Register Courses" styleClass="label-header"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Back" onAction="#goBack" styleClass="button-secondary"/>
+    </HBox>
+
+    <Label text="Select courses to enroll in:"/>
+    <ListView fx:id="courseListView" prefHeight="220"/>
+
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <Button fx:id="updateBtn" text="Update Registration" onAction="#handleRegister" styleClass="button-primary"/>
+        <Label fx:id="messageLabel" styleClass="success-text"/>
+    </HBox>
+</VBox>

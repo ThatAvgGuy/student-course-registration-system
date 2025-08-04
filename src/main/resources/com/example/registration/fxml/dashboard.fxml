@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox spacing="18" xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.registration.controller.DashboardController"
+      stylesheets="@../css/styles.css"
+      style="-fx-padding:25; -fx-background-color:#eef3fb;">
+
+    <HBox spacing="12" alignment="CENTER_LEFT">
+        <VBox>
+            <Label text="Dashboard" styleClass="label-header"/>
+            <Label fx:id="welcomeLabel" text="" style="-fx-font-size:16; -fx-text-fill:#1f357f;"/>
+        </VBox>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button text="Register Course" onAction="#openRegister" styleClass="button-secondary"/>
+        <Button text="View Registered" onAction="#openRegistered" styleClass="button-secondary"/>
+        <Button text="Logout" onAction="#handleLogout" styleClass="button-secondary"/>
+        <Button text="Exit" fx:id="exitBtn" styleClass="button-danger"/>
+    </HBox>
+
+
+    <HBox spacing="30">
+        <VBox spacing="12" styleClass="card" prefWidth="340">
+            <Label text="Your Profile" styleClass="label-header"/>
+            <GridPane hgap="10" vgap="8">
+                <Label text="Name:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="nameField" GridPane.rowIndex="0" GridPane.columnIndex="1" styleClass="text-field"/>
+                <Label fx:id="nameError" styleClass="error-text" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Email:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="emailField" GridPane.rowIndex="2" GridPane.columnIndex="1" styleClass="text-field"/>
+                <Label fx:id="emailError" styleClass="error-text" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                <Label text="Program:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="programBox" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+                <Label fx:id="programError" styleClass="error-text" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+                <Label text="Semester:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="semesterBox" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+                <Label fx:id="semesterError" styleClass="error-text" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+            </GridPane>
+            <HBox spacing="10">
+                <Button fx:id="saveProfileBtn" text="Save Profile" styleClass="button-primary" disable="true"/>
+                <Label fx:id="profileStatus" styleClass="success-text"/>
+            </HBox>
+        </VBox>
+
+        <VBox spacing="12" styleClass="card" prefWidth="420">
+            <Label text="Course Registration Trend (last 6 months)" styleClass="label-header"/>
+            <BarChart fx:id="barChart" prefHeight="260">
+                <xAxis>
+                    <CategoryAxis fx:id="xAxis" label="Month"/>
+                </xAxis>
+                <yAxis>
+                    <NumberAxis label="Registrations"/>
+                </yAxis>
+            </BarChart>
+        </VBox>
+    </HBox>
+</VBox>

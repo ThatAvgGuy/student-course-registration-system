@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox spacing="16" alignment="CENTER" xmlns="http://javafx.com/javafx/17"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.registration.controller.LoginController"
+      stylesheets="@../css/styles.css"
+      style="-fx-padding:40; -fx-background-color:#eef3fb;">
+
+    <VBox spacing="10" alignment="CENTER" styleClass="card" prefWidth="420">
+        <Label text="Student Course Registration System" styleClass="label-header"/>
+        <Label text="Login to continue" styleClass="label-sub"/>
+
+        <TextField fx:id="usernameField" promptText="Username" styleClass="text-field"/>
+        <Label fx:id="usernameError" styleClass="error-text"/>
+
+        <PasswordField fx:id="passwordField" promptText="Password" styleClass="password-field"/>
+        <Label fx:id="passwordError" styleClass="error-text"/>
+
+        <Label fx:id="messageLabel" styleClass="error-text"/>
+
+        <HBox spacing="15" alignment="CENTER">
+            <Button fx:id="loginBtn" text="Login" onAction="#handleLogin" styleClass="button-primary"/>
+            <Button text="Exit" onAction="#handleExit" styleClass="button-secondary"/>
+        </HBox>
+
+        <Hyperlink text="Register new student" onAction="#openRegisterStudent"/>
+    </VBox>
+</VBox>

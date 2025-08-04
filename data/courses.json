@@ -1,0 +1,6 @@
+[
+  { "code": "JAVA101", "name": "Java Programming", "credits": 3 },
+  { "code": "DBMS201", "name": "Database Systems", "credits": 3 },
+  { "code": "PYTH301", "name": "Python Development", "credits": 2 },
+  { "code": "WEBD401", "name": "Web Development", "credits": 3 }
+]

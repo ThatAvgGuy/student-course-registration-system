@@ -1,0 +1,178 @@
+/* Base */
+.root {
+  -fx-font-family: "Segoe UI", system-ui, sans-serif;
+  -fx-background-color: #f0f4fb; /* light blue background */
+}
+
+/* Cards */
+.card {
+  -fx-background-color: white;
+  -fx-padding: 16;
+  -fx-background-radius: 10;
+  -fx-effect: dropshadow(gaussian, rgba(30, 60, 120, 0.15), 15, 0, 0, 4);
+}
+
+/* Headers */
+.label-header {
+  -fx-font-size: 22px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #1E3A8A; /* deep blue */
+}
+
+.label-sub {
+  -fx-text-fill: #1E90FF; /* bright blue */
+}
+
+/* Inputs */
+.text-field, .password-field {
+  -fx-background-radius: 6;
+  -fx-border-radius: 6;
+  -fx-border-color: #c5d9f1;
+  -fx-padding: 8 12;
+  -fx-background-color: white;
+}
+
+/* Buttons */
+.button-primary {
+  -fx-background-color: #1E90FF; /* blue */
+  -fx-text-fill: white;
+  -fx-font-weight: bold;
+  -fx-background-radius: 8;
+  -fx-padding: 8 16;
+}
+
+.button-secondary {
+  -fx-background-color: transparent;
+  -fx-border-color: #1E90FF;
+  -fx-text-fill: #1E90FF;
+  -fx-border-radius: 8;
+  -fx-background-radius: 8;
+  -fx-padding: 8 16;
+}
+
+.button-danger {
+  -fx-background-color: #D32F2F; /* red */
+  -fx-text-fill: white;
+  -fx-background-radius: 8;
+  -fx-padding: 8 16;
+}
+
+/* Table */
+.table-view {
+  -fx-background-radius: 6;
+  -fx-border-radius: 6;
+}
+
+/* Messages */
+.error-text {
+  -fx-text-fill: #B00020;
+  -fx-font-size: 12px;
+}
+
+.success-text {
+  -fx-text-fill: #007700;
+  -fx-font-size: 12px;
+}
+
+/* Navigation link */
+.nav-link {
+  -fx-text-fill: #1E90FF;
+  -fx-font-weight: bold;
+  -fx-underline: true;
+  -fx-cursor: hand;
+}
+
+/* Validation states */
+.text-field.invalid, .password-field.invalid, .combo-box.invalid {
+  -fx-border-color: #d32f2f; /* red */
+  -fx-border-width: 2;
+  -fx-border-radius: 6;
+}
+
+.text-field.valid, .password-field.valid, .combo-box.valid {
+  -fx-border-color: #28a745; /* green */
+  -fx-border-width: 2;
+  -fx-border-radius: 6;
+}
+
+/* Disabled primary button (already in use via binding) */
+.button-primary:disabled {
+  -fx-opacity: 0.6;
+  -fx-cursor: default;
+}
+
+/* Card style */
+.card {
+  -fx-background-color: white;
+  -fx-padding: 20;
+  -fx-background-radius: 12;
+  -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 14, 0, 0, 4);
+}
+
+/* Headers */
+.label-header {
+  -fx-font-size: 24;
+  -fx-font-weight: bold;
+  -fx-text-fill: #1f357f;
+}
+
+/* Buttons */
+.button-primary {
+  -fx-background-color: #62b0ff;
+  -fx-text-fill: white;
+  -fx-padding: 10 18;
+  -fx-background-radius: 8;
+  -fx-font-weight: bold;
+}
+.button-primary:disabled {
+  -fx-opacity: 0.6;
+}
+
+.button-secondary {
+  -fx-background-color: transparent;
+  -fx-border-color: #62b0ff;
+  -fx-text-fill: #1f357f;
+  -fx-padding: 8 16;
+  -fx-background-radius: 8;
+  -fx-border-radius: 8;
+  -fx-font-weight: 600;
+}
+
+.button-danger {
+  -fx-background-color: #e74c3c;
+  -fx-text-fill: white;
+  -fx-padding: 8 16;
+  -fx-background-radius: 8;
+  -fx-font-weight: bold;
+}
+
+/* Validation input */
+.text-field.invalid, .combo-box.invalid, .password-field.invalid {
+  -fx-border-color: #d32f2f;
+  -fx-border-width: 2;
+  -fx-border-radius: 6;
+}
+.text-field.valid, .combo-box.valid, .password-field.valid {
+  -fx-border-color: #28a745;
+  -fx-border-width: 2;
+  -fx-border-radius: 6;
+}
+
+.error-text {
+  -fx-text-fill: #d32f2f;
+  -fx-font-size: 11;
+}
+
+.success-text {
+  -fx-text-fill: #28a745;
+  -fx-font-size: 12;
+}
+.label-sub {
+  -fx-font-size: 14;
+  -fx-text-fill: #4d7fff;
+}
+#welcomeLabel {
+  -fx-font-size: 16;
+  -fx-font-weight: 500;
+  -fx-text-fill: #2a4db7;
+}

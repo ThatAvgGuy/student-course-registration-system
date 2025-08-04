@@ -1,5 +1,3 @@
-# student-course-registration-system
-folder containing project 
 # Student Course Registration System (JavaFX)
 
 ## Overview
